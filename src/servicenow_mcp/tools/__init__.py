@@ -163,6 +163,15 @@ from servicenow_mcp.tools.developer_table_choice import (
     reorder_choices,
 )
 
+# Add these imports to the existing file
+from servicenow_mcp.tools.system_properties import (
+    list_system_properties,
+    get_system_property,
+    create_system_property,
+    update_system_property,
+    delete_system_property,
+)
+
 # from servicenow_mcp.tools.request_tools import create_request, update_request
 
 __all__ = [
@@ -313,6 +322,13 @@ __all__ = [
     "delete_choice",
     "bulk_create_choices",
     "reorder_choices",
+
+    # System Property tools
+    "list_system_properties",
+    "get_system_property", 
+    "create_system_property",
+    "update_system_property",
+    "delete_system_property",
     
     # Future tools
     # "create_problem",

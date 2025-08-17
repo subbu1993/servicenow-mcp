@@ -428,6 +428,21 @@ from servicenow_mcp.tools.developer_table_choice import (
     bulk_create_choices as bulk_create_choices_tool,
     reorder_choices as reorder_choices_tool,
 )
+# Add these imports to the existing imports section
+from servicenow_mcp.tools.system_properties import (
+    ListSystemPropertiesParams,
+    GetSystemPropertyParams,
+    CreateSystemPropertyParams,
+    UpdateSystemPropertyParams,
+    DeleteSystemPropertyParams,
+)
+from servicenow_mcp.tools.system_properties import (
+    list_system_properties as list_system_properties_tool,
+    get_system_property as get_system_property_tool,
+    create_system_property as create_system_property_tool,
+    update_system_property as update_system_property_tool,
+    delete_system_property as delete_system_property_tool,
+)
 
 # Define a type alias for the Pydantic models or dataclasses used for params
 ParamsModel = Type[Any]  # Use Type[Any] for broader compatibility initially
@@ -1257,6 +1272,40 @@ def get_tool_definitions(
             "Reorder choices by updating their sequence values.",
             "json",  # Tool returns list/dict
         ),
-
+        "list_system_properties": (
+            list_system_properties_tool,
+            ListSystemPropertiesParams,
+            str,
+            "List system properties from ServiceNow with optional filtering by category, active status, or search query",
+            "json",
+        ),
+        "get_system_property": (
+            get_system_property_tool,
+            GetSystemPropertyParams,
+            str,
+            "Get a specific system property from ServiceNow by name",
+            "json",
+        ),
+        "create_system_property": (
+            create_system_property_tool,
+            CreateSystemPropertyParams,
+            str,
+            "Create a new system property in ServiceNow with specified name, value, and optional configuration",
+            "json",
+        ),
+        "update_system_property": (
+            update_system_property_tool,
+            UpdateSystemPropertyParams,
+            str,
+            "Update an existing system property in ServiceNow, modifying value, description, or access roles",
+            "json",
+        ),
+        "delete_system_property": (
+            delete_system_property_tool,
+            DeleteSystemPropertyParams,
+            str,
+            "Delete a system property from ServiceNow by name",
+            "json",
+        ),
     }
     return tool_definitions

@@ -121,6 +121,12 @@ platform_developer:
   - delete_acl
   # Security Elevation
   - security_elevation
+  # System Properties
+  - list_system_properties
+  - get_system_property
+  - create_system_property
+  - update_system_property
+  - delete_system_property
 
 agile_management:
   # Story Management

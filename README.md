@@ -278,6 +278,19 @@ The default `config/tool_packages.yaml` includes the following role-based packag
 8. **remove_group_members** - Remove members from a group in ServiceNow
 9. **list_groups** - List groups with filtering options
 
+#### Platform Developer Tools
+
+1. **list_script_includes** - List script includes with filtering options
+2. **get_script_include** - Get details of a specific script include
+3. **create_script_include** - Create new script includes
+4. **update_script_include** - Update existing script includes
+5. **delete_script_include** - Delete script includes
+6. **list_system_properties** - List system properties with filtering capabilities
+7. **get_system_property** - Get a specific system property by name
+8. **create_system_property** - Create new system properties for custom configurations
+9. **update_system_property** - Update existing system property values and settings
+10. **delete_system_property** - Delete custom system properties
+
 #### UI Policy Tools
 
 1. **create_ui_policy** - Creates a ServiceNow UI Policy, typically for a Catalog Item.
@@ -505,6 +518,14 @@ Below are some example natural language queries you can use with Claude to inter
 - "Get the details of the custom project tracking table"
 - "Create a reference field that links to the user table"
 - "Add a choice field with predefined options for priority levels"
+
+#### Platform Developer Examples
+
+- "List all system properties related to email configuration"
+- "Show me the value of the glide.email.smtp.active system property"
+- "Create a new system property called 'custom.feature.enabled' with value 'true'"
+- "Update the system property 'custom.timeout.value' to '300'"
+- "Delete the system property 'deprecated.feature.flag'"
 
 ### Example Scripts
 
